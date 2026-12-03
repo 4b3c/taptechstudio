@@ -246,10 +246,15 @@ footer {
   nav a { margin-left: 14px; font-size: 13px; }
 }
 
-.social-links { display: flex; gap: 20px; justify-content: center; margin-top: 0; }
-.social-links a { color: var(--muted); display: inline-flex; padding: 4px; transition: color 0.2s; }
-.social-links a:hover { color: var(--accent); }
-.social-links svg { width: 22px; height: 22px; fill: currentColor; }
+.social-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: -4px; }
+.social-links a {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px;
+  color: var(--text); font-size: 13px; font-weight: 500; text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+.social-links a:hover { border-color: var(--accent); color: var(--accent); }
+.social-links svg { width: 16px; height: 16px; fill: currentColor; flex: none; }
 
 .legal-links { margin-top: 16px; font-size: 13px; opacity: 0.6; }
 .legal-links a { color: inherit; }
